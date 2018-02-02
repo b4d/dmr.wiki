@@ -1,5 +1,7 @@
+Permanent TS1 - 293 Slovenija (Slovenija) + 293112 ARON (Slovenija)
+
 * 2930 Tehnika (Slovenija)
-* 2931 Ljubljana (Osrednja Slovenija) 
+* 2931 Ljubljana (Osrednja Slovenija)
 * 2932 Maribor (Vzhodna Stajerska) 
 * 2933 Celje (Zahodna štajerska)
 * 2934 Kranj (Gorenjska)

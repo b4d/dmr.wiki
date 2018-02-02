@@ -1,8 +1,13 @@
 2930 Tehnika (Slovenija)
+
 2931 Ljubljana (Osrednja Slovenija) 
+
 2932 Maribor (Vzhodna Stajerska) 
+
 2933 Celje (Zahodna štajerska)
+
 2934 Kranj (Gorenjska)
+
 2935 Nova Gorica (Primorska)
 2936 Koper (Obala)
 2937 Novo mesto (Dolenjska)

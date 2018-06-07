@@ -1,5 +1,4 @@
-V omrežju Brandmeister lahko zahtevate različne informacije preko SMS sporočila. Za zahtevo pošljite specifično kombinacijo ključnih besed na DMR ID 262993. Omrežje oziroma izbrani repetitor vam bo odgovoril na zahtevo s SMS sporočilom, ki bo vsebovalo zahtevane podatke. Spodaj je navedenih nekaj ključnih besed. Ukazi ne ločijo velikih oziroma malih črk.
-
+V omrežju Brandmeister lahko zahtevamo različne informacije preko SMS sporočila. Za zahtevo pošljemo specifično kombinacijo ključnih besed na DMR ID 262993. Omrežje oziroma izbrani repetitor nam bo odgovoril na zahtevo s SMS sporočilom, ki bo vsebovalo zahtevane podatke. Spodaj je navedenih nekaj ključnih besed. Ukazi ne ločijo velikih oziroma malih črk.
 
 Ukazi:
 * `help` - Pomoč

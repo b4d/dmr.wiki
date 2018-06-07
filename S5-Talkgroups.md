@@ -17,9 +17,7 @@ Permanent TS1 - 293 Slovenija (Slovenija) + 293112 ARON (Slovenija)
 * 293112 ARON (Slovenija)
 
 
-**Tilen Cestnik**
-
-V S5 DMR omrežju se uporabljata dva time slota (dve časovni okni) in sicer :
+**Tilen Cestnik**: V S5 DMR omrežju se uporabljata dva time slota (dve časovni okni) in sicer :
 
 TS1, na katerem statično deluje slovenska govorna skupina 293 in skupina 293112 - ARON ter
 TS2, na katerem statično delujejo slovenske regijske skupine 2931, 2932, 2933 itd.

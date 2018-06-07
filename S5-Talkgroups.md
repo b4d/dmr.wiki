@@ -17,8 +17,8 @@ Permanent TS1 - 293 Slovenija (Slovenija) + 293112 ARON (Slovenija)
 * 293112 ARON (Slovenija)
 
 
-Tilen Cestnik
-Tilen upravlja članstvo, moderatorje, nastavitve in objave za skupino S5 RPT.
+**Tilen Cestnik**
+
 V S5 DMR omrežju se uporabljata dva time slota (dve časovni okni) in sicer :
 
 TS1, na katerem statično deluje slovenska govorna skupina 293 in skupina 293112 - ARON ter

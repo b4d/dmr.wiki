@@ -23,3 +23,6 @@ Furthermore it’s possible to route DMR messages into the DAPNet pager network.
 
 
 A pager message for DAPNet is to be sent in the format [callsign] [message], for instance PX0XXX This is a message from DMR to DAPNet . This sends a messagetext ‘This is a message from DMR to DAPNet’ to user PX0XXX . Prerequisite is that ‘PX0XXX’ is a registered DAPNet user.
+
+
+Vir: http://brandmeisternetwork.blogspot.com/2017/12/sms-functions-via-dmr.html

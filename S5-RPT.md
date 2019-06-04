@@ -16,7 +16,6 @@ Number | Name (LH) | City | TS1 | TS2 | TX | RX
 [293011](https://brandmeister.network/?page=repeater&id=293011) | [S55DKV](https://brandmeister.network/?page=lh&ContextID=%5E293011$) | Krvavec | 293, 293112 | 2931, 2934 | 438.475 | 430.875 
 [293012](https://brandmeister.network/?page=repeater&id=293012) | [S55DHF](https://brandmeister.network/?page=lh&ContextID=%5E293012$) | Kum | 293, 293112 | 29311, 29313 | 438.275 | 430.675 
 [293013](https://brandmeister.network/?page=repeater&id=293013) | [S55DLJ](https://brandmeister.network/?page=lh&ContextID=%5E293013$) | Krim, Ljubljana| 293, 293112 | 2931 | 438.2 | 430.6 
-[293016](https://brandmeister.network/?page=repeater&id=293016) | [S55DCE](https://brandmeister.network/?page=lh&ContextID=%5E293016$) | Celje | 293, 293112 | 2933 | 438.5 | 430.9 
 [293017](https://brandmeister.network/?page=repeater&id=293017) | [S55UTB](https://brandmeister.network/?page=lh&ContextID=%5E293017$) | Zgornji Kocjan, Radenci | 293, 293112 | 2938 | 438.725 | 431.125  
 [293018](https://brandmeister.network/?page=repeater&id=293018) | [S55DIB](https://brandmeister.network/?page=lh&ContextID=%5E293018$) | Karlovica, Il. Bistrica | 293, 293112 | 29310 | 439.375 | 431.775 
 [293019](https://brandmeister.network/?page=repeater&id=293019) | [S55UBO](https://brandmeister.network/?page=lh&ContextID=%5E293019$) | Kobla| 293, 293112 | 2932, 2934 | 439.025 | 431.425 

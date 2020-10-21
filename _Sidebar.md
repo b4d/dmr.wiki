@@ -5,3 +5,5 @@
 [WW RPT map](https://dmr.dm7ds.de/map/all.php?fbclid=IwAR3PitJvAUZ2s9pufojc1jU2ZK2Nj9zklS_wRB7TigEUz8xEJS4ijccN86o)
 
 [S5 DMR stats by Matevž - S55L](http://dmr.dyn.ts.si:5555)
+
+[S5 DMR RPT status](https://dmr.net.hamradio.si)
